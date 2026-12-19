@@ -1,0 +1,26 @@
+{
+  "name": "final-boss-fight",
+  "description": "Final Boss fight — an isometric factory exploration game",
+  "version": "1.4.0",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --config vite/config.dev.mjs",
+    "build": "tsc && vite build --config vite/config.prod.mjs",
+    "test": "node tests/sim.mjs && node tests/route.mjs && node tests/navigation.mjs && node tests/labs.mjs && node tests/overhaul.mjs && node tests/facility.mjs && node tests/audio.mjs && node tests/zombie.mjs && node tests/horde.mjs && node tests/assist.mjs",
+    "preview": "vite preview",
+    "art": "node scripts/map.mjs && node scripts/actors.cjs && node scripts/blast.mjs && node scripts/zombie.cjs && node scripts/zombie.cjs --brute && node scripts/zombie.cjs --crawler && node scripts/zombie.cjs --leaker && node scripts/zombie.cjs --crucible && node scripts/zombie.cjs --hunter"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "terser": "^5.39.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.3.1"
+  },
+  "dependencies": {
+    "phaser": "4.0.0"
+  },
+  "type": "module"
+}

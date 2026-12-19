@@ -1,0 +1,1 @@
+{"lower":{"idle":[0,6],"walk":[48,10],"run":[128,10],"dash":[208,6],"defeat":[256,10]},"upper":{"aim":[0,1],"shoot":[16,4],"reload":[80,8],"hit":[144,4],"defeat":[176,10]},"width":168,"height":180}

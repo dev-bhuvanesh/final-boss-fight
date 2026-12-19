@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="144" viewBox="0 0 160 48">
+<defs><linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f4faff"/><stop offset=".35" stop-color="#9bb0ba"/><stop offset=".5" stop-color="#4c596c"/><stop offset="1" stop-color="#182839"/></linearGradient></defs>
+<path fill="#142233" stroke="#081222" stroke-width="4" stroke-linejoin="round" d="M4 10h32l6-4h28l5 3h24V5h28v3h11V5h17v31h-17v-3h-32l-4 5H78l-5-5H55l-6 11H36l3-15H24L5 35Z"/>
+<path fill="url(#steel)" d="M5 12h25v12H19L6 30Zm29 1 9-5h25l6 4h25v16H34Zm66-3h54v10h-54Zm0 12h54v10h-54Z"/>
+<path fill="#f79326" d="M30 11h7v15h-7Zm13 1h30l9 6v9H43zm36 17h27l-5 7H80zm60-22h7v27h-7z"/>
+<path fill="#ffdc79" d="M44 12h26l6 4H44zm36 17h24v2H80z"/>
+<path stroke="#202c37" stroke-width="4" d="M50 18v7m8-7v7m8-7v7m8-7v7m41-15v21m12-21v21"/>
+<path fill="#a4b4c1" d="M41 31h11l-5 10h-8zm44-18h8v11h-8z"/><path stroke="#ffd054" stroke-width="3" d="M150 11v6m0 7v6M11 17h13"/>
+</svg>

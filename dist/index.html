@@ -14,9 +14,9 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>Final Boss fight • Foundry 01</title>
     <script src="https://game-cdn.poki.com/scripts/v2/poki-sdk.js"></script>
-    <script type="module" crossorigin src="./assets/index-D58BaRTg.js"></script>
+    <script type="module" crossorigin src="./assets/index-sC66GW6a.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/phaser-BsrCdXJJ.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-T0Bk2Naz.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BTR_-JFT.css">
   </head>
   <body>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
@@ -40,26 +40,28 @@
       </filter>
     </svg>
     <section id="rotate-phone" hidden aria-labelledby="rotate-title">
-      <div>
-        <small><b>///</b> FOUNDRY &nbsp; / &nbsp; 01</small>
+      <div class="hazard-trim top" aria-hidden="true"></div>
+      <div class="rotate-card">
         <svg viewBox="0 0 200 200" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="100" cy="100" r="98" stroke-width="1" opacity=".22" stroke-dasharray="5 5"/>
           <path d="M32 65a76 76 0 0 1 111-28l-4-20m4 20-21 3M168 135a76 76 0 0 1-111 28l4 20m-4-20 21-3"/>
           <g class="handset"><rect x="39" y="66" width="122" height="68" rx="10" fill="#111d23" stroke="#fff1d6"/>
           <path d="M148 92v16M76 112l10-24m8 24 10-24m8 24 10-24"/></g>
         </svg>
-        <h1 id="rotate-title">Rotate your<br/><em>phone</em></h1>
-        <p id="rotate-help" aria-live="polite">Turn your phone sideways to play.</p>
-        <button id="rotate-action">Enter landscape</button>
+        <h1 id="rotate-title">ROTATE<br/><em>PHONE</em></h1>
+        <p id="rotate-help" aria-live="polite">Turn sideways to enter the arena.</p>
+        <button id="rotate-action" class="gbtn gbtn-play">PLAY FULLSCREEN</button>
       </div>
+      <div class="hazard-trim bottom" aria-hidden="true"></div>
     </section>
     <div id="loading" role="status" aria-live="polite">
+      <div class="hazard-trim top" aria-hidden="true"></div>
       <div class="load-box">
-        <small><b>///</b> FOUNDRY &nbsp; / &nbsp; 01</small>
-        <img class="load-logo" src="assets/foundry/logo.webp" alt="Final Boss fight" width="320" height="181" />
+        <img class="load-logo" src="assets/foundry/logo.webp" alt="Final Boss fight" width="380" height="215" />
         <div class="load-track"><i id="load-fill"></i></div>
         <span id="load-pct">LOADING &nbsp; 0%</span>
       </div>
+      <div class="hazard-trim bottom" aria-hidden="true"></div>
     </div>
     <div id="game-container"></div>
   </body>
